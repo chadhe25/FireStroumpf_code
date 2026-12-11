@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Éditeurs / système
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Livrables générés
+dist/
+*.zip

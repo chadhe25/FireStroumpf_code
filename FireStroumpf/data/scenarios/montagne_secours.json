@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "carte": "../cartes/montagne.png",
+  "inverser": false,
+  "base": [
+    10,
+    10
+  ],
+  "robots": [
+    {
+      "nom": "Chenille",
+      "type": "CHENILLES",
+      "vitesseMoyenne": 1.0,
+      "capaciteEau": 200,
+      "puissanceExtinction": 8,
+      "icone": "carre"
+    },
+    {
+      "nom": "Patte1",
+      "type": "PATTES",
+      "vitesseMoyenne": 1.2,
+      "capaciteEau": 60,
+      "puissanceExtinction": 5,
+      "icone": "triangle"
+    },
+    {
+      "nom": "Patte2",
+      "type": "PATTES",
+      "vitesseMoyenne": 1.2,
+      "capaciteEau": 60,
+      "puissanceExtinction": 5,
+      "icone": "triangle"
+    }
+  ],
+  "incendies": [
+    {
+      "position": [
+        100,
+        45
+      ],
+      "intensite": 100
+    },
+    {
+      "position": [
+        20,
+        80
+      ],
+      "intensite": 80
+    },
+    {
+      "position": [
+        60,
+        50
+      ],
+      "intensite": 70
+    }
+  ]
+}

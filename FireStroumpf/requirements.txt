@@ -1,0 +1,2 @@
+# Lecture des images de cartes (PNG, JPEG, BMP...). Tkinter (interface) est fourni avec Python.
+Pillow>=7.0

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "carte": "../cartes/foret.png",
+  "inverser": false,
+  "base": [
+    10,
+    10
+  ],
+  "robots": [
+    {
+      "nom": "Chenille",
+      "type": "CHENILLES",
+      "vitesseMoyenne": 1.0,
+      "capaciteEau": 200,
+      "puissanceExtinction": 8,
+      "icone": "carre"
+    },
+    {
+      "nom": "Patte",
+      "type": "PATTES",
+      "vitesseMoyenne": 1.2,
+      "capaciteEau": 60,
+      "puissanceExtinction": 5,
+      "icone": "triangle"
+    },
+    {
+      "nom": "Roue1",
+      "type": "ROUES",
+      "vitesseMoyenne": 2.0,
+      "capaciteEau": 100,
+      "puissanceExtinction": 6,
+      "icone": "cercle"
+    },
+    {
+      "nom": "Roue2",
+      "type": "ROUES",
+      "vitesseMoyenne": 2.0,
+      "capaciteEau": 100,
+      "puissanceExtinction": 6,
+      "icone": "losange"
+    }
+  ],
+  "incendies": [
+    {
+      "position": [
+        80,
+        15
+      ],
+      "intensite": 90
+    },
+    {
+      "position": [
+        75,
+        60
+      ],
+      "intensite": 120
+    },
+    {
+      "position": [
+        30,
+        40
+      ],
+      "intensite": 60
+    },
+    {
+      "position": [
+        90,
+        72
+      ],
+      "intensite": 150
+    }
+  ]
+}

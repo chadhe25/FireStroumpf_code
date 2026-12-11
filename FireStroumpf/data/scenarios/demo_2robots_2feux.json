@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "carte": "../cartes/plaine.png",
+  "inverser": false,
+  "base": [
+    8,
+    8
+  ],
+  "robots": [
+    {
+      "nom": "r1",
+      "type": "CHENILLES",
+      "vitesseMoyenne": 1.0,
+      "capaciteEau": 200,
+      "puissanceExtinction": 8,
+      "icone": "carre"
+    },
+    {
+      "nom": "r2",
+      "type": "ROUES",
+      "vitesseMoyenne": 2.0,
+      "capaciteEau": 100,
+      "puissanceExtinction": 6,
+      "icone": "cercle"
+    }
+  ],
+  "incendies": [
+    {
+      "position": [
+        62,
+        42
+      ],
+      "intensite": 80
+    },
+    {
+      "position": [
+        20,
+        34
+      ],
+      "intensite": 50
+    }
+  ]
+}
